@@ -1,0 +1,636 @@
+{
+  "session_1763902146391_rifsyahuj": {
+    "session_id": "session_1763902146391_rifsyahuj",
+    "history": [
+      {
+        "role": "assistant",
+        "content": "Hello! I'm YXA, your campus assistant! Ask me about classes, library, or cafeteria! 🎓"
+      },
+      {
+        "role": "user",
+        "content": "may i know what is the history of pwc"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi there! Ready to explore campus life? What would you like to know?"
+      },
+      {
+        "role": "user",
+        "content": "yes"
+      },
+      {
+        "role": "assistant",
+        "content": "HUMSS strand focuses on Humanities and Social Sciences. Ideal for students interested in law, education, psychology, and social sciences!"
+      },
+      {
+        "role": "user",
+        "content": "thank you"
+      },
+      {
+        "role": "assistant",
+        "content": "Anytime! I'm here whenever you have questions about campus life! 😊"
+      },
+      {
+        "role": "user",
+        "content": "so what is the history of pwc"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! I'm YXA, your campus assistant! How can I help you today? 😊"
+      },
+      {
+        "role": "user",
+        "content": "what are other strands"
+      },
+      {
+        "role": "assistant",
+        "content": "For Senior High School, PWC has:\n• Academic Track: STEM, ABM, HUMSS\n• TVL Track: ICT, Art & Design, Home Economics, Tourism Management"
+      },
+      {
+        "role": "user",
+        "content": "tell about more stem"
+      },
+      {
+        "role": "assistant",
+        "content": "STEM strand focuses on Science, Technology, Engineering, and Mathematics. Perfect for students interested in engineering, medicine, IT, and science-related courses!"
+      },
+      {
+        "role": "user",
+        "content": "how about the ICT"
+      },
+      {
+        "role": "assistant",
+        "content": "ICT strand covers Information and Communications Technology including programming, animation, and computer skills."
+      },
+      {
+        "role": "user",
+        "content": "What does ICT have?"
+      },
+      {
+        "role": "assistant",
+        "content": "ICT strand covers Information and Communications Technology including programming, animation, and computer skills."
+      },
+      {
+        "role": "user",
+        "content": "what about the history of pwc"
+      },
+      {
+        "role": "assistant",
+        "content": "Hey! Great to see you! Ask me about classes, library, cafeteria, or campus history!"
+      }
+    ],
+    "message_count": 10,
+    "has_greeted": true,
+    "used_responses": {
+      "greetings": [
+        "Hello! I'm YXA, your campus assistant! Ask me about classes, library, or cafeteria! 🎓",
+        "Hi there! Ready to explore campus life? What would you like to know?",
+        "Hello! I'm YXA, your campus assistant! How can I help you today? 😊",
+        "Hey! Great to see you! Ask me about classes, library, cafeteria, or campus history!"
+      ],
+      "lunch": [
+        "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM."
+      ],
+      "cafeteria": [
+        "Cafeteria is open from 7:30 AM to 6:00 PM."
+      ],
+      "history": [
+        "Philippine Women's College was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It started as the Philippine Women's School of Arts and Crafts and has grown into a respected educational institution.",
+        "PWC was established in 1919 by Conrado Benitez and Francisca Tirona Benitez. It began as a school focusing on arts and crafts for women and has evolved into a comprehensive educational institution."
+      ],
+      "mission": [
+        "To foster a supportive, inclusive, safe, and positive learning environment that empowers students for success."
+      ],
+      "humss": [
+        "HUMSS strand focuses on Humanities and Social Sciences. Ideal for students interested in law, education, psychology, and social sciences!"
+      ],
+      "thanks": [
+        "Anytime! I'm here whenever you have questions about campus life! 😊"
+      ],
+      "strands": [
+        "For Senior High School, PWC has:\n• Academic Track: STEM, ABM, HUMSS\n• TVL Track: ICT, Art & Design, Home Economics, Tourism Management"
+      ],
+      "stem": [
+        "STEM strand focuses on Science, Technology, Engineering, and Mathematics. Perfect for students interested in engineering, medicine, IT, and science-related courses!"
+      ],
+      "ict": [
+        "ICT strand covers Information and Communications Technology including programming, animation, and computer skills."
+      ]
+    },
+    "created_at": "2025-11-23T20:49:11.113743",
+    "last_activity": "2025-11-23T20:50:28.116168"
+  },
+  "session_1763904045846_28cy5ojq3": {
+    "session_id": "session_1763904045846_28cy5ojq3",
+    "history": [
+      {
+        "role": "assistant",
+        "content": "Hi there! I'm here to help with campus life. What would you like to know? 😊"
+      },
+      {
+        "role": "user",
+        "content": "yes"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm not sure about that. Try asking about campus facilities, schedules, or history!"
+      },
+      {
+        "role": "user",
+        "content": "history of pwc"
+      },
+      {
+        "role": "assistant",
+        "content": "Philippine Women's College was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It started as the Philippine Women's School of Arts and Crafts and has grown into a respected educational institution."
+      },
+      {
+        "role": "user",
+        "content": "Library hours?"
+      },
+      {
+        "role": "assistant",
+        "content": "Library hours: 8 AM–8 PM weekdays, 9 AM–5 PM weekends."
+      },
+      {
+        "role": "user",
+        "content": "What time is lunch?"
+      },
+      {
+        "role": "assistant",
+        "content": "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM."
+      },
+      {
+        "role": "user",
+        "content": "What strands are offered in Senior High?"
+      },
+      {
+        "role": "assistant",
+        "content": "For Senior High School, PWC has:\n• Academic Track: STEM, ABM, HUMSS\n• TVL Track: ICT, Art & Design, Home Economics, Tourism Management"
+      }
+    ],
+    "message_count": 11,
+    "has_greeted": true,
+    "used_responses": {
+      "greetings": [
+        "Hi there! I'm here to help with campus life. What would you like to know? 😊"
+      ],
+      "lunch": [
+        "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM."
+      ],
+      "cafeteria": [
+        "Cafeteria is open from 7:30 AM to 6:00 PM."
+      ],
+      "history": [
+        "Philippine Women's College was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It started as the Philippine Women's School of Arts and Crafts and has grown into a respected educational institution."
+      ],
+      "mission": [
+        "To foster a supportive, inclusive, safe, and positive learning environment that empowers students for success."
+      ],
+      "humss": [
+        "HUMSS strand focuses on Humanities and Social Sciences. Ideal for students interested in law, education, psychology, and social sciences!"
+      ],
+      "library": [
+        "Library hours: 8 AM–8 PM weekdays, 9 AM–5 PM weekends."
+      ],
+      "strands": [
+        "For Senior High School, PWC has:\n• Academic Track: STEM, ABM, HUMSS\n• TVL Track: ICT, Art & Design, Home Economics, Tourism Management"
+      ]
+    },
+    "created_at": "2025-11-23T21:20:55.613290",
+    "last_activity": "2025-11-23T21:21:18.462414"
+  },
+  "session_1763994128941_2zk9nqjj2": {
+    "session_id": "session_1763994128941_2zk9nqjj2",
+    "history": [
+      {
+        "role": "assistant",
+        "content": "Hi there! I'm here to help with campus life. What would you like to know? 😊"
+      },
+      {
+        "role": "user",
+        "content": "what is the pwc history"
+      },
+      {
+        "role": "assistant",
+        "content": "PWC was established in 1919 by Conrado Benitez and Francisca Tirona Benitez. It began as a school focusing on arts and crafts for women and has evolved into a comprehensive educational institution."
+      },
+      {
+        "role": "user",
+        "content": "what about the davao pwc history"
+      },
+      {
+        "role": "assistant",
+        "content": "To elaborate further: Philippine Women's College was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It started as the Philippine Women's School of Arts and Crafts and has grown into a respected educational institution."
+      },
+      {
+        "role": "user",
+        "content": "pwc davao"
+      },
+      {
+        "role": "assistant",
+        "content": "PWC alumnae from Mindanao saw the need to spread and promote the educational objectives of their Alma Mater among the young people in the region. Their vision took a significant step forward when the PWU Board of Trustees approved the proposal to establish a Mindanao-based campus."
+      },
+      {
+        "role": "user",
+        "content": "Oh thank you"
+      },
+      {
+        "role": "assistant",
+        "content": "Anytime! I'm here whenever you have questions about campus life! 😊"
+      },
+      {
+        "role": "user",
+        "content": "How much is tuition?"
+      },
+      {
+        "role": "assistant",
+        "content": "For specific tuition fees and payment options, kindly check with our Accounting Department. We have installment plans and scholarship programs for academically excellent students."
+      },
+      {
+        "role": "user",
+        "content": "What are the admission requirements?"
+      },
+      {
+        "role": "assistant",
+        "content": "For admission requirements and enrollment process, you'll need: Form 138 (Report Card), Good Moral Certificate, Birth Certificate, and 2x2 ID pictures. The enrollment period typically starts in May for the upcoming school year."
+      }
+    ],
+    "message_count": 12,
+    "has_greeted": true,
+    "used_responses": {
+      "greetings": [
+        "Hi there! I'm here to help with campus life. What would you like to know? 😊"
+      ],
+      "history": [
+        "Philippine Women's College was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It started as the Philippine Women's School of Arts and Crafts and has grown into a respected educational institution.",
+        "PWC was established in 1919 by Conrado Benitez and Francisca Tirona Benitez. It began as a school focusing on arts and crafts for women and has evolved into a comprehensive educational institution."
+      ],
+      "lunch": [
+        "⏰ Lunch serving hours: 11:00 AM - 1:30 PM"
+      ],
+      "library": [
+        "⏰ Library hours: 7:00 AM - 5:00 PM weekdays",
+        "Library hours: 7 AM– 5 PM weekdays."
+      ],
+      "cafeteria": [
+        "Cafeteria is open from 7:30 AM to 6:00 PM."
+      ],
+      "history in pwc davao": [
+        "As a result, the Philippine Women's College of Davao (PWC) was founded and officially opened its doors to students in 1953, extending the institution's commitment to holistic and values-driven education beyond Luzon and into the southern Philippines.",
+        "PWC alumnae from Mindanao saw the need to spread and promote the educational objectives of their Alma Mater among the young people in the region. Their vision took a significant step forward when the PWU Board of Trustees approved the proposal to establish a Mindanao-based campus."
+      ],
+      "uniform": [
+        "We have prescribed uniforms for regular days and P.E. days. Fridays allow civilian attire following the dress code. Complete uniform policy is available at the Student Affairs Office.",
+        "School uniform is required Monday-Thursday. P.E. uniform is worn during Physical Education days. Friday is civilian day with proper attire. Specific uniform guidelines are in the student handbook."
+      ],
+      "stem": [
+        "STEM strand focuses on Science, Technology, Engineering, and Mathematics. Perfect for students interested in engineering, medicine, IT, and science-related courses!"
+      ],
+      "humss": [
+        "HUMSS strand focuses on Humanities and Social Sciences. Ideal for students interested in law, education, psychology, and social sciences!"
+      ],
+      "thanks": [
+        "Anytime! I'm here whenever you have questions about campus life! 😊"
+      ],
+      "tuition": [
+        "For specific tuition fees and payment options, kindly check with our Accounting Department. We have installment plans and scholarship programs for academically excellent students."
+      ],
+      "admission": [
+        "For admission requirements and enrollment process, you'll need: Form 138 (Report Card), Good Moral Certificate, Birth Certificate, and 2x2 ID pictures. The enrollment period typically starts in May for the upcoming school year."
+      ]
+    },
+    "created_at": "2025-11-24T22:22:12.827462",
+    "last_activity": "2025-11-24T22:23:02.492085"
+  },
+  "session_1763996503079_hn924e1ex": {
+    "session_id": "session_1763996503079_hn924e1ex",
+    "history": [
+      {
+        "role": "assistant",
+        "content": "Hi there! I'm here to help with campus life. What would you like to know? 😊"
+      },
+      {
+        "role": "user",
+        "content": "What strands are offered in Senior High?"
+      },
+      {
+        "role": "assistant",
+        "content": "For Senior High School, PWC has:\n• Academic Track: STEM, ABM, HUMSS\n• TVL Track: ICT, Art & Design, Home Economics, Tourism Management"
+      },
+      {
+        "role": "user",
+        "content": "What time is lunch?"
+      },
+      {
+        "role": "assistant",
+        "content": "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM."
+      },
+      {
+        "role": "user",
+        "content": "Library hours?"
+      },
+      {
+        "role": "assistant",
+        "content": "⏰ Library hours: 7:00 AM - 5:00 PM weekdays"
+      },
+      {
+        "role": "user",
+        "content": "How much is tuition?"
+      },
+      {
+        "role": "assistant",
+        "content": "For specific tuition fees and payment options, kindly check with our Accounting Department. We have installment plans and scholarship programs for academically excellent students."
+      },
+      {
+        "role": "user",
+        "content": "What are the admission requirements?"
+      },
+      {
+        "role": "assistant",
+        "content": "For admission requirements and enrollment process, you'll need: Form 138 (Report Card), Good Moral Certificate, Birth Certificate, and 2x2 ID pictures. The enrollment period typically starts in May for the upcoming school year."
+      },
+      {
+        "role": "user",
+        "content": "What time will the school start?"
+      },
+      {
+        "role": "assistant",
+        "content": "Art & Design strand focuses on creative arts, visual design, and artistic skills development."
+      },
+      {
+        "role": "user",
+        "content": "What time will the school start"
+      },
+      {
+        "role": "assistant",
+        "content": "Art & Design strand focuses on creative arts, visual design, and artistic skills development."
+      },
+      {
+        "role": "user",
+        "content": "i mean what time is the school start"
+      },
+      {
+        "role": "assistant",
+        "content": "Art & Design strand focuses on creative arts, visual design, and artistic skills development."
+      },
+      {
+        "role": "user",
+        "content": "time"
+      },
+      {
+        "role": "assistant",
+        "content": "Classes start at 8:00 AM every weekday."
+      },
+      {
+        "role": "user",
+        "content": "bruh"
+      },
+      {
+        "role": "assistant",
+        "content": "That's an interesting question! I'm best at helping with campus information like class schedules, library hours, or cafeteria times."
+      },
+      {
+        "role": "user",
+        "content": "what time will the class start"
+      },
+      {
+        "role": "assistant",
+        "content": "Classes start at 8:00 AM every weekday."
+      },
+      {
+        "role": "user",
+        "content": "What about the flag ceremony"
+      },
+      {
+        "role": "assistant",
+        "content": "To elaborate further: Classes start at 8:00 AM every weekday."
+      },
+      {
+        "role": "user",
+        "content": "flag ceremony"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm not sure about that. Try asking about campus facilities, schedules, or history!"
+      },
+      {
+        "role": "user",
+        "content": "what time will flag ceremony start?"
+      },
+      {
+        "role": "assistant",
+        "content": "The flag ceremony starts at 7:30 AM."
+      },
+      {
+        "role": "user",
+        "content": "thank you"
+      },
+      {
+        "role": "assistant",
+        "content": "You're very welcome! Is there anything else you'd like to know?"
+      }
+    ],
+    "message_count": 30,
+    "has_greeted": true,
+    "used_responses": {
+      "greetings": [
+        "Hi there! I'm here to help with campus life. What would you like to know? 😊"
+      ],
+      "strands": [
+        "For Senior High School, PWC has:\n• Academic Track: STEM, ABM, HUMSS\n• TVL Track: ICT, Art & Design, Home Economics, Tourism Management"
+      ],
+      "lunch": [
+        "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM.",
+        "⏰ Lunch serving hours: 11:00 AM - 1:30 PM"
+      ],
+      "library": [
+        "Library hours: 7 AM– 5 PM weekdays."
+      ],
+      "tuition": [
+        "For specific tuition fees and payment options, kindly check with our Accounting Department. We have installment plans and scholarship programs for academically excellent students."
+      ],
+      "admission": [
+        "For admission requirements and enrollment process, you'll need: Form 138 (Report Card), Good Moral Certificate, Birth Certificate, and 2x2 ID pictures. The enrollment period typically starts in May for the upcoming school year."
+      ],
+      "art and design": [
+        "Art & Design strand focuses on creative arts, visual design, and artistic skills development."
+      ],
+      "class end": [
+        "Classes end at 5:00 PM every weekday."
+      ],
+      "class": [
+        "Classes start at 8:00 AM every weekday."
+      ],
+      "cafeteria": [
+        "Cafeteria is open from 7:30 AM to 6:00 PM."
+      ],
+      "flag ceremony": [
+        "The flag ceremony starts at 7:30 AM."
+      ],
+      "uniform": [
+        "School uniform is required Monday-Thursday. P.E. uniform is worn during Physical Education days. Friday is civilian day with proper attire. Specific uniform guidelines are in the student handbook.",
+        "We have prescribed uniforms for regular days and P.E. days. Fridays allow civilian attire following the dress code. Complete uniform policy is available at the Student Affairs Office."
+      ],
+      "humss": [
+        "HUMSS strand focuses on Humanities and Social Sciences. Ideal for students interested in law, education, psychology, and social sciences!"
+      ],
+      "history": [
+        "Philippine Women's College was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It started as the Philippine Women's School of Arts and Crafts and has grown into a respected educational institution."
+      ],
+      "thanks": [
+        "You're very welcome! Is there anything else you'd like to know?"
+      ]
+    },
+    "created_at": "2025-11-24T23:01:45.057450",
+    "last_activity": "2025-11-24T23:03:27.574916"
+  },
+  "session_1764028445847_nz2y3ivta": {
+    "session_id": "session_1764028445847_nz2y3ivta",
+    "history": [
+      {
+        "role": "assistant",
+        "content": "Hi there! I'm here to help with campus life. What would you like to know? 😊"
+      },
+      {
+        "role": "user",
+        "content": "What is the history of PWC?"
+      },
+      {
+        "role": "assistant",
+        "content": "Philippine Women's College was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It started as the Philippine Women's School of Arts and Crafts and has grown into a respected educational institution."
+      },
+      {
+        "role": "user",
+        "content": "what about the tuition fees"
+      },
+      {
+        "role": "assistant",
+        "content": "To elaborate further: PWC was established in 1919 by Conrado Benitez and Francisca Tirona Benitez. It began as a school focusing on arts and crafts for women and has evolved into a comprehensive educational institution."
+      },
+      {
+        "role": "user",
+        "content": "tuition fees"
+      },
+      {
+        "role": "assistant",
+        "content": "I can provide general information about fees! For specific amounts, please contact the Accounting Office."
+      },
+      {
+        "role": "user",
+        "content": "What are the admission requirements?"
+      },
+      {
+        "role": "assistant",
+        "content": "Admission requirements include: High school report card, certificate of good moral character, PSA birth certificate, and recent photos. You can get the complete list from our Registrar's Office."
+      },
+      {
+        "role": "user",
+        "content": "Library hours?"
+      },
+      {
+        "role": "assistant",
+        "content": "⏰ Library hours: 7:00 AM - 5:00 PM weekdays"
+      },
+      {
+        "role": "user",
+        "content": "What time will the school starts"
+      },
+      {
+        "role": "assistant",
+        "content": "Art & Design strand focuses on creative arts, visual design, and artistic skills development."
+      },
+      {
+        "role": "user",
+        "content": "what time will school start"
+      },
+      {
+        "role": "assistant",
+        "content": "Art & Design strand focuses on creative arts, visual design, and artistic skills development."
+      },
+      {
+        "role": "user",
+        "content": "time"
+      },
+      {
+        "role": "assistant",
+        "content": "Classes start at 8:00 AM every weekday."
+      },
+      {
+        "role": "user",
+        "content": "What time"
+      },
+      {
+        "role": "assistant",
+        "content": "Classes start at 8:00 AM every weekday."
+      }
+    ],
+    "message_count": 17,
+    "has_greeted": true,
+    "used_responses": {
+      "greetings": [
+        "Hi there! I'm here to help with campus life. What would you like to know? 😊"
+      ],
+      "history": [
+        "Philippine Women's College was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It started as the Philippine Women's School of Arts and Crafts and has grown into a respected educational institution.",
+        "PWC was established in 1919 by Conrado Benitez and Francisca Tirona Benitez. It began as a school focusing on arts and crafts for women and has evolved into a comprehensive educational institution."
+      ],
+      "tuition": [
+        "For specific tuition fees and payment options, kindly check with our Accounting Department. We have installment plans and scholarship programs for academically excellent students."
+      ],
+      "admission": [
+        "Admission requirements include: High school report card, certificate of good moral character, PSA birth certificate, and recent photos. You can get the complete list from our Registrar's Office."
+      ],
+      "library": [
+        "⏰ Library hours: 7:00 AM - 5:00 PM weekdays"
+      ],
+      "art and design": [
+        "Art & Design strand focuses on creative arts, visual design, and artistic skills development."
+      ],
+      "lunch": [
+        "⏰ Lunch serving hours: 11:00 AM - 1:30 PM",
+        "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM."
+      ],
+      "class end": [
+        "Classes end at 5:00 PM every weekday."
+      ],
+      "class": [
+        "Classes start at 8:00 AM every weekday."
+      ]
+    },
+    "created_at": "2025-11-25T07:54:08.478848",
+    "last_activity": "2025-11-25T07:55:36.838367",
+    "response_categories": [
+      "lunch",
+      "lunch",
+      "class end",
+      "class",
+      "lunch",
+      "lunch",
+      "lunch",
+      "lunch",
+      "class end",
+      "class"
+    ]
+  },
+  "session_1764033588692_ipu8kiy3f": {
+    "session_id": "session_1764033588692_ipu8kiy3f",
+    "history": [
+      {
+        "role": "assistant",
+        "content": "Hey! Welcome! I can tell you about class schedules, library hours, campus history and more!"
+      }
+    ],
+    "message_count": 1,
+    "has_greeted": true,
+    "used_responses": {
+      "greetings": [
+        "Hey! Welcome! I can tell you about class schedules, library hours, campus history and more!"
+      ]
+    },
+    "created_at": "2025-11-25T09:19:51.389015",
+    "last_activity": "2025-11-25T09:19:51.389020",
+    "response_categories": [
+      "greetings"
+    ]
+  }
+}

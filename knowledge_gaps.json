@@ -1,0 +1,19 @@
+[
+  {
+    "question": "bruh",
+    "timestamp": "2025-11-24T23:02:21.261853",
+    "frequency": 2
+  },
+  {
+    "question": "flag ceremony",
+    "timestamp": "2025-11-24T23:03:03.838586",
+    "frequency": 2
+  },
+  {
+    "question": "tuition fees",
+    "timestamp": "2025-11-25T07:54:55.759172",
+    "frequency": 2,
+    "category": "financial",
+    "last_asked": "2025-11-25T07:54:55.839668"
+  }
+]

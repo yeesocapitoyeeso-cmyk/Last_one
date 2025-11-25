@@ -1,0 +1,185 @@
+python app.py
+
+class SimpleRetriever:
+    def __init__(self):
+        print("YXA Campus Assistant is ready!")
+        
+        # Campus Q&A Knowledge Base
+        self.campus_qa = [
+            {
+                "keywords": ["lunch", "lunch time", "what time lunch", "when lunch", "eat lunch", "lunch schedule", "lunch hour", "meal time", "food time"],
+                "answers": ["Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM."]
+            },
+            {
+                "keywords": ["library", "library hours", "library time", "library open", "library close", "library schedule", "borrow book", "study area"],
+                "answers": ["Library hours: 8 AM–8 PM weekdays, 9 AM–5 PM weekends."]
+            },
+            {
+                "keywords": ["class end", "dismissal", "class time end", "when class will end", "what time class end", "school over"],
+                "answers": ["Classes end at 5:00 PM every weekday."]
+            },
+            {
+                "keywords": ["class", "class schedule", "class time", "when class", "what time class", "school time", "classes start"],
+                "answers": ["Classes start at 8:00 AM every weekday."]
+            },
+            {
+                "keywords": ["cafeteria", "canteen", "food", "snack", "eat", "drink", "where to eat"],
+                "answers": ["Cafeteria is open from 7:30 AM to 6:00 PM."]
+            },
+            {
+                "keywords": ["flag ceremony", "flag", "ceremony", "national anthem", "morning ceremony", "flag raising"],
+                "answers": ["The flag ceremony starts at 7:30 AM every weekday."]
+            },
+            {
+                "keywords": ["history", "college history", "founder", "when founded", "established", "origin", "pwc history", "philippine women's college", "what is the history of pwc", "who founded pwc"],
+                "answers": [
+                    "Philippine Women's College (PWC) was founded in 1919 by Dean Conrado Benitez and Francisca Tirona Benitez. It began as the Philippine Women's School of Arts and Crafts and has since grown into a leading educational institution empowering women and youth.",
+                    "PWC was established in 1919 by Conrado and Francisca Tirona Benitez. Originally focused on arts and crafts for women, it has evolved into a comprehensive college offering quality education across various fields."
+                ]
+            },
+            {
+                "keywords": ["mission", "vision", "purpose", "goal", "why exist", "what is the mission"],
+                "answers": ["To foster a supportive, inclusive, safe, and positive learning environment that empowers students for success."]
+            },
+            {
+                "keywords": ["strands", "strand", "tracks", "track", "senior high", "shs", "what strands", "what are the strands", "strands offered", "academic tracks", "what tracks", "shs strands"],
+                "answers": [
+                    "PWC offers these Senior High School strands:\n\nACADEMIC TRACK:\n• STEM (Science, Technology, Engineering, Mathematics)\n• ABM (Accountancy, Business, Management)\n• HUMSS (Humanities and Social Sciences)\n\nTVL TRACK:\n• ICT (Information and Communication Technology)\n• Art & Design\n• Home Economics\n• Tourism Management",
+                    "Senior High strands at PWC:\n\nAcademic Track: STEM, ABM, HUMSS\nTVL Track: ICT, Art & Design, Home Economics, Tourism Management"
+                ]
+            },
+            {
+                "keywords": ["stem", "science technology engineering mathematics", "science and technology", "stem strand"],
+                "answers": ["STEM strand focuses on Science, Technology, Engineering, and Mathematics. Ideal for students pursuing careers in medicine, engineering, IT, and scientific research!"]
+            },
+            {
+                "keywords": ["abm", "accountancy business management", "business", "accountancy", "abm strand"],
+                "answers": ["ABM strand covers Accountancy, Business, and Management. Perfect for future entrepreneurs, accountants, managers, and business leaders!"]
+            },
+            {
+                "keywords": ["humss", "humanities social sciences", "humanities", "social sciences", "humss strand"],
+                "answers": ["HUMSS focuses on Humanities and Social Sciences. Great preparation for law, education, psychology, journalism, and public service."]
+            },
+            {
+                "keywords": ["tvl", "technical vocational livelihood", "technical", "vocational", "tvl track"],
+                "answers": ["TVL track offers practical, hands-on training in ICT, Art & Design, Home Economics, and Tourism Management — preparing students for immediate employment or entrepreneurship."]
+            },
+            {
+                "keywords": ["ict", "information technology", "computer", "programming", "animation", "ict strand"],
+                "answers": ["ICT strand teaches programming, computer systems, animation, and digital skills — perfect for future developers and IT professionals!"]
+            },
+            {
+                "keywords": ["art and design", "art & design", "art", "design", "arts", "creative"],
+                "answers": ["Art & Design strand develops creativity through visual arts, graphic design, and artistic expression."]
+            },
+            {
+                "keywords": ["home economics", "home room economic", "cooking", "baking", "culinary", "hospitality"],
+                "answers": ["Home Economics covers culinary arts, food & beverage services, baking, and hospitality management skills."]
+            },
+            {
+                "keywords": ["tourism management", "tourism", "travel", "hospitality", "tour guide", "hotel"],
+                "answers": ["Tourism Management prepares students for careers in travel agencies, hotels, tour operations, event planning, and the tourism industry."]
+            }
+        ]
+
+        # Small Talk Responses
+        self.small_talk = {
+            "greetings": {
+                "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "kamusta"],
+                "responses": [
+                    "Hello! I'm YXA, your PWC campus assistant! How can I help you today?",
+                    "Hi there! Welcome! What would you like to know about PWC?",
+                    "Hey! Great to see you! Ask me anything about classes, strands, or campus life!",
+                    "Good day! I'm here to help with all your PWC questions!"
+                ]
+            },
+            "how_are_you": {
+                "patterns": ["how are you", "how do you do", "how's it going", "what's up", "kamusta ka"],
+                "responses": ["I'm doing great! Ready to help you with anything about PWC!"]
+            },
+            "thanks": {
+                "patterns": ["thank you", "thanks", "thank you so much", "salamat", "appreciate it"],
+                "responses": ["You're very welcome! Anything else I can help with?", "My pleasure! Happy to help!", "Anytime!"]
+            },
+            "goodbye": {
+                "patterns": ["bye", "goodbye", "see you", "see ya", "babay", "ingat"],
+                "responses": ["Goodbye! Have a great day at PWC!", "See you later! Study hard!", "Take care! Come back anytime!"]
+            }
+        }
+
+    def pick_response(self, session: Dict, key: str, responses: List[str]) -> str:
+        used = session.get("used", {}).get(key, [])
+        available = [r for r in responses if r not in used]
+        if not available:
+            available = responses
+            used = []
+        choice = random.choice(available)
+        session.setdefault("used", {})[key] = used[-2:] + [choice]  # Keep only last 3
+        return choice
+
+    def handle_small_talk(self, message: str, session: Dict) -> Tuple[Optional[str], float]:
+        msg = message.lower()
+        for category, data in self.small_talk.items():
+            if any(p in msg for p in data["patterns"]):
+                reply = self.pick_response(session, category, data["responses"])
+                return reply, 0.95
+        return None, 0.0
+
+    def find_answer(self, message: str, session: Dict) -> Tuple[str, float, str]:
+        msg_lower = message.lower()
+
+        # First: Small talk
+        small_talk_reply, confidence = self.handle_small_talk(message, session)
+        if small_talk_reply:
+            return small_talk_reply, confidence, "small_talk"
+
+        # Second: Exact or partial keyword match (SUPER RELIABLE)
+        for qa in self.campus_qa:
+            if any(keyword.lower() in msg_lower for keyword in qa["keywords"]):
+                answer = self.pick_response(session, qa["keywords"][0], qa["answers"])
+                return answer, 0.99, "campus_knowledge"
+
+        # Final fallback
+        fallback = [
+            "I'm not sure about that one. Try asking about class schedules, lunch time, library hours, Senior High strands, or PWC history!",
+            "Hmm, I don't have info on that yet. But I know a lot about campus facilities, schedules, and courses — just ask!",
+            "That's outside my knowledge for now. You can ask me about cafeteria hours, class times, STEM, ABM, or school history!"
+        ]
+        return random.choice(fallback), 0.3, "fallback"
+
+    def process_message(self, user_message: str, session: Dict) -> Dict:
+        answer, confidence, source = self.find_answer(user_message, session)
+        print(f"[YXA] User: {user_message}")
+        print(f"[YXA] Bot: {answer} (source: {source})")
+        return {
+            "answer": answer,
+            "confidence": confidence,
+            "source": source
+        }
+
+
+# ——— TEST IT ———
+if __name__ == "__main__":
+    bot = SimpleRetriever()
+    session = {}
+
+    test_questions = [
+        "what is the history of pwc",
+        "pwc history",
+        "lunch time",
+        "what strands are offered",
+        "tell me about STEM",
+        "library hours",
+        "hi",
+        "thanks",
+        "bye"
+    ]
+
+    print("\n" + "="*60)
+    print("       YXA CAMPUS ASSISTANT - TEST RESULTS")
+    print("="*60)
+
+    for q in test_questions:
+        result = bot.process_message(q, session)
+        print(f"\nQ: {q}")
+        print(f"A: {result['answer']}")
